@@ -4,8 +4,10 @@
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-model-card-gen
+pip install "git+https://github.com/Trysac/u290-model-card-gen"
 ```
 
 The import name is `model_card_gen`. The package has no runtime dependencies.

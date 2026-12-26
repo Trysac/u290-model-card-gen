@@ -66,3 +66,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     return 2  # unreachable, kept for type completeness
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
